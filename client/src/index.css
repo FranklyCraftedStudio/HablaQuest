@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn-tactile {
+    @apply inline-flex items-center justify-center gap-2 font-bold rounded-2xl transition-all duration-150 active:translate-y-0.5 select-none;
+  }
+
+  .btn-primary {
+    @apply btn-tactile bg-emerald-500 hover:bg-emerald-400 text-white shadow-[0_4px_0_0_#059669] active:shadow-[0_1px_0_0_#059669];
+  }
+
+  .btn-secondary {
+    @apply btn-tactile bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border-2 border-slate-200 dark:border-slate-700 shadow-[0_3px_0_0_#cbd5e1] dark:shadow-[0_3px_0_0_#1e293b] active:shadow-none;
+  }
+
+  .btn-amber {
+    @apply btn-tactile bg-amber-500 hover:bg-amber-400 text-slate-950 shadow-[0_4px_0_0_#d97706] active:shadow-[0_1px_0_0_#d97706];
+  }
+
+  .card-surface {
+    @apply bg-white dark:bg-slate-900 border-2 border-slate-200/80 dark:border-slate-800 rounded-3xl shadow-sm;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
